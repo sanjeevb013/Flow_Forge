@@ -1,0 +1,15 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+sqlalchemy>=2.0
+# MySQL driver; cryptography is needed for MySQL 8's default password authentication.
+pymysql>=1.1
+cryptography>=42
+pydantic>=2.9
+pydantic-settings>=2.6
+pyyaml>=6.0
+python-multipart>=0.0.12
+google-genai>=1.0
+numpy>=2.0
+pypdf>=5.0
+pymysql>=1.1
+cryptography>=43

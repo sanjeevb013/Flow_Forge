@@ -1,0 +1,12 @@
+# FlowForge frontend settings, read by vite.config.ts.
+# Edit a value, then restart `npm run dev`. Nothing in this file is secret.
+
+dev_server:
+  # Address you open in the browser: http://localhost:5173
+  host: localhost
+  # If you change the port, add the new address to app.cors_origins in backend/config.yaml.
+  port: 5173
+
+api:
+  # Where the backend is running. Requests to /api are forwarded here during development.
+  url: http://127.0.0.1:8000

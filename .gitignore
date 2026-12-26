@@ -1,0 +1,38 @@
+# Secrets: API keys and the database password. Only the .env.example template is committed.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local data: SQLite database files and uploaded documents
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# Editors, tools and operating system
+.vscode/
+.idea/
+.claude/
+*.log
+.DS_Store
+Thumbs.db
